@@ -12,9 +12,9 @@ Use `skills/scholar-atlas/SKILL.md` directly with an agent that can read local i
 
 Example request:
 
-> Use $scholar-atlas to explain this scholar’s theoretical development. Start with an overview, then give Chinese–English concepts, evidence-backed routes, three relevant active scholars and clearly labelled practical proposals. Show a source overview and references beside key claims in the final report, with the corpus and access limits.
+> Use $scholar-atlas to explain this scholar’s theoretical development. Start with a rendered academic map that locates the work by discipline and subfield, then give Chinese–English concepts, evidence-backed routes, three relevant active scholars and clearly labelled practical proposals. Show a source overview and references beside key claims in the final report, with the corpus and access limits.
 
-The workflow can produce Markdown, JSON, SVG, or a website. If a website is requested and a Sites skill is available, use that implementation workflow; Sites is optional and is not a runtime dependency. Publishing and contacting people require the user’s authorization.
+A standard atlas opens with a rendered academic map linking disciplines and research questions to foundations, representative papers, contributions and evidence limits. The map can live in a report, a portable graphic, or a website, with JSON available as a companion. If a website is requested and a Sites skill is available, use that implementation workflow; Sites is optional and is not a runtime dependency. Publishing and contacting people require the user’s authorization.
 
 Every final website or report must make its sources visible: a **Sources and coverage** overview plus specific references beside key claims. Source cards identify the official profile, Google Scholar/index entry, original paper or other material; explain its role, inspected portion and access limits; and give the observation date and relevant passage location. Scholar supports discovery and bibliographic checks, not original theoretical claims. Full texts, selected passages, index-only records, failed access attempts and private archives remain distinguishable. Private material gets a permitted attribution and access limitation, never a private path or fabricated public link. Sources cannot be confined to the research chat or an unseen JSON file, and the output must not imply exhaustive verification.
 
@@ -38,6 +38,8 @@ The validator checks reference integrity, DOI normalization and duplicate detect
 当前交付的技能标识仍为 `scholar-atlas`，聚焦理解学者的研究轨迹。个人路径探索可以作为后续扩展方向，目前尚未实现。
 
 它的重点是证据分级：引用不等于师承，时间顺序不等于理论继承，主题相关不等于已经合作。每条路线都能回到来源和定位；作者主张、导览者解释、未知事项及未来建议分别标明。论文与版本分开记录，避免把预印本、在线发表和正式卷期重复算成多项成果。
+
+**标准交付包含可直接查看的学术地图。** 地图标出所属学科、子领域及交叉关系，沿研究路线连接概念、代表论文、贡献和证据边界。图例应区分有来源的承接、并行研究及解读性比较。
 
 **最终网页或报告本身必须清晰展示来源。** 除来源总览外，关键断言旁还要有具体出处和页码、章节等定位；每个来源说明用途、实际访问/阅读范围及核验日期。学者官方主页、Google Scholar 等索引与论文原文各有用途，不能用 Scholar 替代理论原文证据。已读全文、仅读选段或摘要、仅查索引、访问失败与用户私有档案要明确区分；私有档案另标公开限制，不暴露私有路径或编造链接。不能只在研究过程或隐藏数据里保留引用，也不能把有限核验说成全量读完。
 
